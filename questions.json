@@ -1,0 +1,148 @@
+{
+  "heading": "Interpreting Expressions",
+  "topics": [
+    {
+      "heading": "Interpreting Expressions",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A number is doubled, then 9 is added. Two students write the expression for this:<br> Zoya’s expression: 2 × m + 9, Ibrahim’s expression: m ÷ 2 + 9.<br> Who wrote the correct expression?"],
+    "options": [
+      { "text": "Only Zoya" },
+      { "text": "Only Ibrahim" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["3 is subtracted from a number, and the result is tripled. Two kids write the expression for this:<br> Ravi’s expression: 3n - 3 × 3, Leena’s expression: 3 × (n - 3).<br> Who is correct?"],
+    "options": [
+      { "text": "Only Ravi" },
+      { "text": "Only Leena" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["A number is increased by 5 and then divided by 4. What expression shows this operation?"],
+    "options": [
+      { "text": "x + 5 ÷ 4" },
+      { "text": "(x + 5) ÷ 4" },
+      { "text": "x ÷ 4 + 5" },
+      { "text": "4 ÷ (x + 5)" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["A movie ticket costs $12. Then:<br>2 movie tickets cost = ______ × $12<br>5 movie tickets cost = ______ × $12<br>n movie tickets cost = ______ × $______ "],
+    "input": ["","","",""],
+    "answer": ["2","5","n","12"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["One ice cream cone costs $8. Then:<br>3 ice cream cones cost = ______ × $8<br>6 ice cream cones cost = ______ × $8<br>k ice cream cones cost = ______ × $______ "],
+    "input": ["","","",""],
+    "answer": ["3","6","k","8"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["A toy cars costs $15. Then:<br>2 toy cars cost = ______ × $15<br>4 toy cars cost = ______ × $15<br>p toy cars cost = ______ × $______ "],
+    "input": ["","","",""],
+    "answer": ["2","4","p","15"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["A pen costs $5. Then:<br>4 pens cost = ______ × $5<br>10 pens cost = ______ × $5<br>m pens cost = ______ × $______ "],
+    "input": ["","","",""],
+    "answer": ["4","10","m","5"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["One cupcake costs $7. Then:<br>2 cupcakes cost = ______ × $7<br>9 cupcakes cost = ______ × $7<br>z cupcakes cost = ______ × $______ "],
+    "input": ["","","",""],
+    "answer": ["2","9","z","7"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["A delivery service charges a base fee of $10 and an additional $3 for each kilogram of weight carried.<br>Make an expression for the total delivery charge if the parcel weighs w kilograms.<br>(For Operations Press: +, -, x, /) <br> ______ ______ ______ ______ w"],
+    "input": ["","","",""],
+    "answer": ["10","+","3","x"]
+  },
+  {
+    "questionNo": 10,
+    "question": ["A car rental company charges a flat fee of $40 plus $15 per day for renting the car.<br>Make an expression for the total rental cost if the car is rented for d days.<br>(For Operations Press: +, -, x, /) <br> ______ ______ ______ ______ d"],
+    "input": ["","","",""],
+    "answer": ["40","+","15","x"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["A printing shop charges a setup fee of $25 and $0.5 per page printed.<br>Make an expression for the total cost of printing p pages.<br>(For Operations Press: +, -, x, /) <br> ______ ______ ______. ______ ______ p"],
+    "input": ["","","","",""],
+    "answer": ["25","+","0","5","x"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["A water park charges a fixed entry fee of $12 and $4 for each ride taken.<br>Make an expression for the total amount paid if a person takes r rides.<br>(For Operations Press: +, -, x, /) <br> ______ ______ ______ ______ r"],
+    "input": ["","","",""],
+    "answer": ["12","+","4","x"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["A moving company charges a base fee of $50 and $10 for every box moved.<br>Make an expression for the total moving cost if b boxes are moved.<br>(For Operations Press: +, -, x, /) <br> ______ ______ ______ ______ b"],
+    "input": ["","","",""],
+    "answer": ["50","+","10","x"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["Rhea buys t shirts and j jeans. Each shirt costs $10, and each jean costs $30.<br>Write an expression for the total cost.<br>(For Operations Press: +, -, x, /) <br> ______ x ______ ______ ______ x ______"],
+    "input": ["","","","",""],
+    "answer": ["10","t","+","30","j"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["Which expression represents “11 subtracted from 2x”?<br>(For Operations Press: +, -, x, /) <br> ______ x ______ ______ "],
+    "input": ["","",""],
+    "answer": ["2","-","11"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["Write an expression for “6 times y from which 2 is subtracted”<br>(For Operations Press: +, -, x, /) <br> ______ ______ y ______ ______"],
+    "input": ["","","",""],
+    "answer": ["6","x","-","2"]
+  },
+  {
+    "questionNo": 17,
+    "question": ["Laksh is x years old. His sister Seema is 4 years younger than Laksh.<br>Make an expression for Seema’s age.<br>(For Operations Press: +, -, x, /) <br> x ______ ______ "],
+    "input": ["",""],
+    "answer": ["-","4"]
+  },
+  {
+    "questionNo": 18,
+    "question": ["There are 6 schools in a district. Each school has r teachers. Each teacher donates p dollars. Write an expression for the total donation collected.<br>(For Operations Press: +, -, x, /) <br> ______ ______ r ______ p"],
+    "input": ["","",""],
+    "answer": ["6","x","x"]
+  },
+  {
+    "questionNo": 19,
+    "question": ["Jacob had k cookies. He ate 8 and then shared the rest among m friends.<br>What expression shows how many cookies each friend got?<br>(For Operations Press: +, -, x, /) <br> (______ - ______) ÷ ______"],
+    "input": ["","",""],
+    "answer": ["k","8","m"]
+  },
+  {
+    "questionNo": 20,
+    "question": ["Ema has z marbles. Her friend Maria  has 5 more marbles than Ema.<br>Make an expression for the number of marbles Maria has.<br>(For Operations Press: +, -, x, /) <br>z ______ ______ "],
+    "input": ["",""],
+    "answer": ["+","5"]
+  }
+]
+
+
+
+    }
+  ]
+}
